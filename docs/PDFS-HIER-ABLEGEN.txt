@@ -1,6 +1,0 @@
-Hier kannst du FREIGEGEBENE, ggf. gekürzte Projektberichte als PDF ablegen.
-Beispiel: titanic-bericht.pdf
-Füge im passenden Projektblock in index.html einen Link ein:
-<a class="project-link" href="docs/titanic-bericht.pdf" target="_blank" rel="noopener">Projektbericht (PDF) ansehen ↗</a>
-
-Achtung: Matrikelnummern, Unterschriften, private Daten sowie vertrauliche Abbildungen und Daten vorher entfernen. Bei Gruppenprojekten Mitautoren berücksichtigen.
